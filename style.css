@@ -1,0 +1,387 @@
+.acc {
+  display: none;
+  color: black;
+  justify-content: center;
+  position: relative;
+  top: 40px;
+}
+@media screen and (min-width: 768px) {
+  .acc {
+    display: flex;
+    color: black;
+    text-align: center;
+    left: 257px;
+  }
+}
+* {
+  box-sizing: border-box;
+  margin: 0;
+  padding: 0;
+}
+
+body {
+  font-family: "figtree";
+}
+
+* {
+  box-sizing: border-box;
+  margin: 0;
+  padding: 0;
+}
+
+body {
+  font-family: "Helvetica Neue", Arial, sans-serif;
+  background-color: #f4f4f4;
+  font-family: Arial, sans-serif;
+  background-color: #f0f0f0;
+  display: flex;
+  justify-content: center;
+  flex-direction: column;
+}
+
+.navbar {
+  display: flex;
+  align-items: stretch;
+  justify-content: space-between;
+  width: 100%;
+  height: 90px;
+  background-color: #ffffff;
+  border-bottom: 1px solid #e0e0e0;
+}
+
+.logo-box {
+  background-color: #ffe600;
+  color: #111111;
+  text-decoration: none;
+  padding: 0 24px;
+  display: flex;
+  flex-direction: column;
+  justify-content: center;
+  font-size: 21px;
+  font-weight: 500;
+  line-height: 1.15;
+  letter-spacing: 0.5px;
+}
+
+.logo-line-1 {
+  display: flex;
+  align-items: center;
+}
+
+.lowercase-i {
+  text-transform: lowercase;
+}
+
+.dash {
+  display: inline-block;
+  width: 22px;
+  height: 2px;
+  background-color: #111111;
+  margin: 0 3px;
+}
+
+.spacer {
+  flex-grow: 1;
+}
+
+.menu-btn {
+  width: 90px;
+  background-color: #000000;
+  border: none;
+  cursor: pointer;
+  display: flex;
+  flex-direction: column;
+  justify-content: center;
+  align-items: center;
+  gap: 6px;
+  transition: background-color 0.2s ease;
+}
+
+.menu-btn:hover {
+  background-color: #222222;
+}
+
+.menu-btn span {
+  display: block;
+  width: 26px;
+  height: 1.5px;
+  background-color: #ffffff;
+}
+.vidman {
+  position: relative;
+  height: 100vh;
+  overflow: hidden;
+}
+
+.vidlol {
+  position: absolute;
+  inset: 0;
+  width: 100%;
+  height: 100%;
+  object-fit: cover;
+  z-index: 0;
+}
+.textbox {
+  position: relative;
+  z-index: 1;
+  color: white;
+  display: flex;
+  flex-direction: column;
+  font-weight: 900;
+  top: 25px;
+  justify-content: space-between;
+}
+.neefar {
+  background-color: #000000;
+  color: white;
+  height: 100px;
+  margin-top: 40px;
+  max-width: 35%;
+}
+
+.affiche {
+  background-color: #ffea00;
+  color: #111111;
+  width: 100%;
+  box-sizing: border-box;
+}
+
+h1 {
+  font-size: 26px;
+  font-weight: 900;
+  margin-top: 0;
+  margin-bottom: 15px;
+  line-height: 1.1;
+}
+
+h2 {
+  font-size: 18px;
+  font-weight: 900;
+  font-style: italic;
+  margin-top: 25px;
+  margin-bottom: 10px;
+}
+
+.badge-dates {
+  background-color: #111111;
+  color: #ffffff;
+  display: inline-block;
+  padding: 8px 12px;
+  font-size: 12px;
+  font-weight: bold;
+  transform: rotate(-2deg);
+  margin-bottom: 10px;
+}
+
+.sous-titre {
+  border: 2px solid #111111;
+  display: inline-block;
+  padding: 5px 12px;
+  font-size: 13px;
+  font-weight: bold;
+  margin-bottom: 15px;
+}
+
+.sous-titre.vert {
+  background-color: #2ecc71;
+  color: #ffffff;
+  border: none;
+}
+
+.ligne {
+  display: flex;
+  justify-content: space-between;
+  margin-bottom: 6px;
+}
+
+.bouton {
+  display: inline-block;
+  background-color: #111111;
+  color: #ffffff;
+  text-decoration: none;
+  font-size: 12px;
+  font-weight: bold;
+  max-width: 50%;
+  min-height: 50%;
+}
+
+.bouton.large {
+  display: block;
+  text-align: center;
+  margin-top: 15px;
+}
+
+.adresse {
+  font-size: 12px;
+  margin-top: 15px;
+  line-height: 1.4;
+}
+@media screen and (min-width: 768px) {
+  .vidman {
+    display: flex;
+    z-index: 0;
+    justify-content: center;
+  }
+}
+@media screen and (min-width: 768px) {
+  .affiche {
+    display: flex;
+    flex-direction: column;
+  }
+}
+
+.agenda {
+  background-color: #66c4ec;
+}
+
+.buttmen {
+  display: flex;
+  flex-direction: column;
+  max-width: 35%;
+  box-sizing: grey;
+
+  position: relative;
+  margin-top: 20px;
+  font-family: "Inter", sans-serif;
+  font-optical-sizing: auto;
+  font-weight: bolder;
+}
+
+.yellow {
+  background-color: yellow;
+  margin: 10px;
+  height: 8vh;
+  box-shadow: black 50%;
+  font-family: "Inter", sans-serif;
+  font-optical-sizing: auto;
+  font-weight: bolder;
+  color: #000000;
+}
+.green {
+  background-color: #3fab6d;
+  margin: 10px;
+  height: 8vh;
+  box-shadow: grey;
+  font-family: "Inter", sans-serif;
+  font-optical-sizing: auto;
+  font-weight: bolder;
+  color: white;
+}
+.pink {
+  background-color: #f5b1b8;
+  margin: 10px;
+  height: 8vh;
+  font-family: "Inter", sans-serif;
+  font-optical-sizing: auto;
+  font-weight: bolder;
+  color: #000000;
+}
+.purp {
+  background-color: #4e366d;
+  margin: 10px;
+  height: 8vh;
+  font-family: "Inter", sans-serif;
+  font-optical-sizing: auto;
+  font-weight: bolder;
+  color: white;
+}
+.pinky {
+  background-color: #f5b1b8;
+  margin: 10px;
+  height: 8vh;
+  font-family: "Inter", sans-serif;
+  font-optical-sizing: auto;
+  font-weight: bolder;
+  min-width: 35%;
+  color: #000000;
+}
+.eat {
+  background-color: #eb5b5a;
+  margin: 10px;
+  height: 8vh;
+  font-family: "Inter", sans-serif;
+  font-optical-sizing: auto;
+  font-weight: bolder;
+  min-width: 35%;
+  color: white;
+}
+.white {
+  background-color: white;
+  margin: 10px;
+  height: 8vh;
+  font-family: "Inter", sans-serif;
+  font-optical-sizing: auto;
+  font-weight: bolder;
+  text-align: center;
+  color: #000000;
+}
+.buttduo {
+  display: flex;
+  flex-direction: row;
+  margin: 10px;
+  height: 8vh;
+  font-family: "Inter", sans-serif;
+  font-optical-sizing: auto;
+  font-weight: bolder;
+  min-width: 35%;
+  justify-content: space-between;
+}
+
+.cloud {
+  display: flex;
+  justify-content: space-between;
+  width: 100%;
+  height: 150px;
+}
+
+.cloud1 {
+  width: 140px;
+  align-self: flex-end;
+}
+
+.cloud2 {
+  width: 140px;
+}
+.artisto {
+  background-color: #f5b1b8;
+}
+.bg-black {
+  background-color: #000000;
+  color: white;
+}
+.bg-pink {
+  background-color: #f5b1b8;
+  color: black;
+}
+.bg-green {
+  background-color: #3fab6d;
+  color: black;
+}
+.bg-purple {
+  background-color: #4e366d;
+  color: black;
+}
+.bg-red {
+  background-color: #eb5b5a;
+  color: black;
+}
+.bg-yellow {
+  background-color: #feea0f;
+  color: black;
+}
+.artists-table {
+  display: grid;
+  grid-template-columns: repeat(2, 1fr);
+  border-top: 1px solid #000000;
+}
+
+td {
+  background-color: white;
+}
+.son {
+  color: white;
+}
+.yellbut {
+  background-color: #feea0f;
+  color: #000000;
+}
